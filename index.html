@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Стартовый экран — лендинг</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="theme-color" content="#0B1020" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#" aria-label="Главная">
+        <svg class="logo-mark" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#7C3AED"/>
+              <stop offset="100%" stop-color="#4F46E5"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="24" height="24" rx="6" fill="url(#g)"/>
+        </svg>
+        <span class="logo-text">Nova</span>
+      </a>
+
+      <nav class="header-actions">
+        <a class="login-link" href="#login">Войти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Стартовый экран">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="title">
+            Запускайте проекты быстрее<br/>
+            и увереннее
+          </h1>
+          <p class="subtitle">
+            Инструменты для команды, чтобы стартовать кампании без лишних кликов
+            и доводить релизы до результата.
+          </p>
+          <button class="cta" type="button">Начать</button>
+        </div>
+
+        <div class="hero-media" aria-hidden="true">
+          <!-- Компактная абстракция: визуально «лёгкая», не перетягивает внимание -->
+          <svg class="media-art" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Декоративная абстракция">
+            <defs>
+              <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#EEF2FF"/>
+                <stop offset="100%" stop-color="#EDE9FE"/>
+              </linearGradient>
+              <linearGradient id="blob" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#A78BFA"/>
+                <stop offset="100%" stop-color="#6366F1"/>
+              </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="600" height="420" rx="28" fill="url(#bgGrad)"/>
+            <circle cx="180" cy="160" r="96" fill="url(#blob)" opacity="0.92"/>
+            <circle cx="370" cy="250" r="140" fill="url(#blob)" opacity="0.55"/>
+            <rect x="320" y="80" width="190" height="20" rx="10" fill="#C7D2FE" opacity="0.9"/>
+            <rect x="320" y="112" width="160" height="20" rx="10" fill="#DDD6FE" opacity="0.9"/>
+            <rect x="320" y="144" width="130" height="20" rx="10" fill="#E0E7FF" opacity="0.9"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
